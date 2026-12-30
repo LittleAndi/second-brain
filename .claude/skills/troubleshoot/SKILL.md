@@ -1,13 +1,14 @@
 ---
 name: troubleshoot
 description: >
-  Triage a problem and produce a conformant troubleshooting note. Use this skill when the
-  user describes something that went wrong — an error, a failure, an unexpected outcome —
-  and wants it captured in the knowledge base.
-  USE FOR: "I'm getting error X", "why does Y fail", "something's not working", "document
-  this bug", "save this issue", "capture this problem", "write up what went wrong".
-  DO NOT USE FOR: updating an existing troubleshooting note (use update-note), creating other
-  note types (use create-note), answering questions from existing notes (use summarize).
+  Write up a problem as a conformant troubleshooting note in the knowledge base. Use this
+  skill when the user describes something that went wrong (an error, a failure, an
+  unexpected outcome) and wants it captured as a note.
+  USE FOR: "document this bug", "save this issue", "capture this problem", "write up what
+  went wrong", "add a troubleshooting note for this error".
+  DO NOT USE FOR: debugging or fixing a problem in the current project, updating an existing
+  troubleshooting note (use update-note), creating other note types (use create-note),
+  answering questions from existing notes (use summarize).
 ---
 
 ## Workflow
@@ -35,7 +36,7 @@ The output MUST:
 - Set `last_updated` to today's date
 - Use the exact error message or symptom verbatim in `## Problem`
 - Mark unknown sections as `TBD`
-- Be between 150 and 500 words (excluding frontmatter)
+- Be between 200 and 1000 words (excluding frontmatter)
 
 The output MUST NOT:
 

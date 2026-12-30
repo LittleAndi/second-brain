@@ -4,10 +4,11 @@ description: >
   Generate a new knowledge base note from raw input. Use this skill when the user provides
   a problem description, concept explanation, procedure outline, error message, reference
   material, or anything else they want to capture and remember.
-  USE FOR: "add a note about X", "document this", "capture this concept", "create a note for
-  this error", "save this procedure", "write a note about this decision", "note this down".
-  DO NOT USE FOR: updating an existing note (use update-note), summarising existing notes
-  (use summarize), validating a note (use validate-note).
+  USE FOR: "add a note about X", "capture this concept", "create a note for this error",
+  "save this procedure", "write a note about this decision", "note this down".
+  DO NOT USE FOR: documenting code in the current project (READMEs, docs/, comments),
+  updating an existing note (use update-note), summarising existing notes (use summarize),
+  validating a note (use validate-note).
 ---
 
 ## Workflow
@@ -46,7 +47,7 @@ The output MUST:
 - Set `last_updated` to today's date in `YYYY-MM-DD` format
 - Include all section headings required for the declared type as defined in the `## Schema` section below
 - Contain no section with fewer than one sentence of content
-- Be between 200 and 500 words (excluding frontmatter)
+- Be between 200 and 1000 words (excluding frontmatter)
 - Use kebab-case for all tags
 - End with a `## Related` section (may be empty if no relations are known)
 
@@ -176,7 +177,6 @@ Additional sections may be inserted between `## Details` and `## Related` when t
 
 ### Content Constraints
 
-- Target word count: 200–500 words
-- Maximum word count: 1000 words
+- Word count: 200–1000 words (excluding frontmatter)
 - Language: explicit and unambiguous; avoid pronouns without antecedents
 - Standard Markdown only; no custom syntax; avoid tables unless necessary

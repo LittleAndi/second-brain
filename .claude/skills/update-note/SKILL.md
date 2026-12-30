@@ -55,7 +55,7 @@ last_updated: <YYYY-MM-DD>
 Field rules:
 
 - `title`: Human-readable, sentence-case, no trailing punctuation
-- `type`: MUST be one of the five well-known values listed above OR any descriptive kebab-case string for a custom type
+- `type`: MUST be one of the five well-known values (`concept`, `procedure`, `troubleshooting`, `decision`, `reference`) OR any descriptive kebab-case string for a custom type
 - `tags`: MUST be lowercase; MUST use kebab-case for multi-word tags; MUST include at least one descriptive tag
 - `summary`: One sentence; MUST contain the key entity or error; max 160 characters
 - `status`: `draft` while content is being developed; `stable` once verified; `deprecated` when superseded
@@ -142,7 +142,6 @@ Additional sections may be present between `## Details` and `## Related` for cus
 
 ### Content Constraints
 
-- Target word count: 200–500 words
-- Maximum word count: 1000 words
+- Word count: 200–1000 words (excluding frontmatter)
 - Language: explicit and unambiguous; avoid pronouns without antecedents
 - Standard Markdown only; no custom syntax; avoid tables unless necessary
