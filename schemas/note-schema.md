@@ -260,8 +260,7 @@ A file is valid when ALL of the following are true:
 
 ## Content Constraints
 
-- Target word count: 200–500 words
-- Maximum word count: 1000 words
+- Word count: 200–1000 words (excluding frontmatter)
 - Language: explicit and unambiguous; avoid pronouns without antecedents
 - Repeat key entities rather than using pronouns
 - Standard Markdown only; no custom syntax; avoid tables unless necessary
